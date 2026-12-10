@@ -10,7 +10,7 @@ public:
             int idx=mp[operations[i][0]];
             nums[idx]=operations[i][1];
             mp[operations[i][1]]=idx;
-            
+            mp.erase(operations[i][0]);
         }
         return nums;
     }
