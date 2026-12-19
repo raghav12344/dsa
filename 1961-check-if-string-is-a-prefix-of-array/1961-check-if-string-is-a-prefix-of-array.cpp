@@ -11,7 +11,6 @@ public:
             l+=words[i].size();
             tmp+=words[i];
         }
-        
         if(tmp==s)
             return true;
         else 
